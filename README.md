@@ -17,6 +17,7 @@ Is what it is and it's predictable
 #
 
 **[Chorus]**
+
 All the "I love you's" and "I'm sorry's" were said
 
 We had our sex and then we made amends, that's right
